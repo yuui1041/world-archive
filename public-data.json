@@ -1,0 +1,47 @@
+{
+  "format": "WORLD_ARCHIVE_PUBLIC",
+  "version": 1,
+  "creator": "묵경",
+  "publishedAt": "2026-12-07T14:52:51.869Z",
+  "worlds": [
+    {
+      "id": "honok",
+      "name": "혼옥 : 영천문",
+      "color": "#8c9c89",
+      "subtitle": "",
+      "type": "",
+      "genre": "",
+      "description": "",
+      "symbol": "",
+      "symbolType": "text",
+      "symbolImage": "",
+      "coverImage": "",
+      "categories": [
+        {
+          "id": "honok-category-1",
+          "parentId": null,
+          "name": "인물",
+          "icon": "♙",
+          "color": "#c4ae83",
+          "defaultView": "card",
+          "order": 0,
+          "profileFields": []
+        },
+        {
+          "id": "honok-category-2",
+          "parentId": null,
+          "name": "지역",
+          "icon": "⌖",
+          "color": "#c4ae83",
+          "defaultView": "card",
+          "order": 2,
+          "profileFields": []
+        }
+      ],
+      "documents": [],
+      "relations": [],
+      "maps": [],
+      "timelineEvents": []
+    }
+  ]
+}
