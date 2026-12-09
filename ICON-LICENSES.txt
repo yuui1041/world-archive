@@ -1,0 +1,229 @@
+만상루 서고 — 전문 아이콘 출처 및 라이선스
+
+SVG colors adapted at selection; SVG Repo plum outline color adaptation.
+
+Iconify source mirror https://github.com/iconify/icon-sets
+
+Emoji One (Monotone) — Emoji One (https://github.com/EmojiTwo/emojitwo)
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Game Icons — GameIcons (https://github.com/game-icons/icons)
+CC BY 3.0 https://github.com/game-icons/icons/blob/master/license.txt
+
+IconPark Outline — ByteDance (https://github.com/bytedance/IconPark)
+Apache 2.0 https://github.com/bytedance/IconPark/blob/master/LICENSE
+
+Fluent Emoji High Contrast — Microsoft Corporation (https://github.com/microsoft/fluentui-emoji)
+MIT https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+
+Font Awesome 6 Solid — Dave Gandy (https://github.com/FortAwesome/Font-Awesome)
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Lucide — Lucide Contributors (https://github.com/lucide-icons/lucide)
+ISC https://github.com/lucide-icons/lucide/blob/main/LICENSE
+
+Plum Flower — SVG Repo, CC0 https://www.svgrepo.com/svg/493827/plum-flower
+
+Individual assets (source + license):
+
+x:plum: SVG Repo | CC0 | https://www.svgrepo.com/svg/493827/plum-flower
+l:book: Lucide | ISC | https://icon-sets.iconify.design/lucide/book/
+l:book-open: Lucide | ISC | https://icon-sets.iconify.design/lucide/book-open/
+l:library: Lucide | ISC | https://icon-sets.iconify.design/lucide/library/
+l:file-text: Lucide | ISC | https://icon-sets.iconify.design/lucide/file-text/
+l:scroll: Lucide | ISC | https://icon-sets.iconify.design/lucide/scroll/
+l:feather: Lucide | ISC | https://icon-sets.iconify.design/lucide/feather/
+l:pen-tool: Lucide | ISC | https://icon-sets.iconify.design/lucide/pen-tool/
+l:bookmark: Lucide | ISC | https://icon-sets.iconify.design/lucide/bookmark/
+l:folder: Lucide | ISC | https://icon-sets.iconify.design/lucide/folder/
+l:archive: Lucide | ISC | https://icon-sets.iconify.design/lucide/archive/
+l:star: Lucide | ISC | https://icon-sets.iconify.design/lucide/star/
+l:flag: Lucide | ISC | https://icon-sets.iconify.design/lucide/flag/
+l:search: Lucide | ISC | https://icon-sets.iconify.design/lucide/search/
+l:eye: Lucide | ISC | https://icon-sets.iconify.design/lucide/eye/
+l:key: Lucide | ISC | https://icon-sets.iconify.design/lucide/key/
+l:lock: Lucide | ISC | https://icon-sets.iconify.design/lucide/lock/
+l:tag: Lucide | ISC | https://icon-sets.iconify.design/lucide/tag/
+l:compass: Lucide | ISC | https://icon-sets.iconify.design/lucide/compass/
+l:map: Lucide | ISC | https://icon-sets.iconify.design/lucide/map/
+l:history: Lucide | ISC | https://icon-sets.iconify.design/lucide/history/
+l:calendar-days: Lucide | ISC | https://icon-sets.iconify.design/lucide/calendar-days/
+l:network: Lucide | ISC | https://icon-sets.iconify.design/lucide/network/
+l:image: Lucide | ISC | https://icon-sets.iconify.design/lucide/image/
+l:gem: Lucide | ISC | https://icon-sets.iconify.design/lucide/gem/
+l:user-round: Lucide | ISC | https://icon-sets.iconify.design/lucide/user-round/
+l:users: Lucide | ISC | https://icon-sets.iconify.design/lucide/users/
+l:baby: Lucide | ISC | https://icon-sets.iconify.design/lucide/baby/
+l:crown: Lucide | ISC | https://icon-sets.iconify.design/lucide/crown/
+l:shield: Lucide | ISC | https://icon-sets.iconify.design/lucide/shield/
+l:heart: Lucide | ISC | https://icon-sets.iconify.design/lucide/heart/
+l:heart-handshake: Lucide | ISC | https://icon-sets.iconify.design/lucide/heart-handshake/
+l:handshake: Lucide | ISC | https://icon-sets.iconify.design/lucide/handshake/
+l:swords: Lucide | ISC | https://icon-sets.iconify.design/lucide/swords/
+l:heart-crack: Lucide | ISC | https://icon-sets.iconify.design/lucide/heart-crack/
+l:unlink: Lucide | ISC | https://icon-sets.iconify.design/lucide/unlink/
+l:link: Lucide | ISC | https://icon-sets.iconify.design/lucide/link/
+l:infinity: Lucide | ISC | https://icon-sets.iconify.design/lucide/infinity/
+l:skull: Lucide | ISC | https://icon-sets.iconify.design/lucide/skull/
+l:ghost: Lucide | ISC | https://icon-sets.iconify.design/lucide/ghost/
+l:graduation-cap: Lucide | ISC | https://icon-sets.iconify.design/lucide/graduation-cap/
+l:scale: Lucide | ISC | https://icon-sets.iconify.design/lucide/scale/
+l:house: Lucide | ISC | https://icon-sets.iconify.design/lucide/house/
+l:git-branch: Lucide | ISC | https://icon-sets.iconify.design/lucide/git-branch/
+l:fingerprint: Lucide | ISC | https://icon-sets.iconify.design/lucide/fingerprint/
+l:drama: Lucide | ISC | https://icon-sets.iconify.design/lucide/drama/
+l:sparkles: Lucide | ISC | https://icon-sets.iconify.design/lucide/sparkles/
+l:footprints: Lucide | ISC | https://icon-sets.iconify.design/lucide/footprints/
+e:dragon: Emoji One (Monotone) | CC BY 4.0 | https://icon-sets.iconify.design/emojione-monotone/dragon/
+f:dragon: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/dragon/
+e:dragon-face: Emoji One (Monotone) | CC BY 4.0 | https://icon-sets.iconify.design/emojione-monotone/dragon-face/
+f:phoenix-bird: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/phoenix-bird/
+g:tiger-head: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/tiger-head/
+l:zap: Lucide | ISC | https://icon-sets.iconify.design/lucide/zap/
+l:wind: Lucide | ISC | https://icon-sets.iconify.design/lucide/wind/
+l:cloud-fog: Lucide | ISC | https://icon-sets.iconify.design/lucide/cloud-fog/
+l:moon: Lucide | ISC | https://icon-sets.iconify.design/lucide/moon/
+l:sun: Lucide | ISC | https://icon-sets.iconify.design/lucide/sun/
+l:mountain: Lucide | ISC | https://icon-sets.iconify.design/lucide/mountain/
+p:lotus: IconPark Outline | Apache 2.0 | https://icon-sets.iconify.design/icon-park-outline/lotus/
+g:bamboo: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/bamboo/
+l:tree-pine: Lucide | ISC | https://icon-sets.iconify.design/lucide/tree-pine/
+l:sword: Lucide | ISC | https://icon-sets.iconify.design/lucide/sword/
+g:katana: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/katana/
+g:barbed-spear: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/barbed-spear/
+g:fist: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/fist/
+g:poison-bottle: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/poison-bottle/
+g:health-potion: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/health-potion/
+p:chinese-pavilion: IconPark Outline | Apache 2.0 | https://icon-sets.iconify.design/icon-park-outline/chinese-pavilion/
+l:fan: Lucide | ISC | https://icon-sets.iconify.design/lucide/fan/
+l:castle: Lucide | ISC | https://icon-sets.iconify.design/lucide/castle/
+l:wand: Lucide | ISC | https://icon-sets.iconify.design/lucide/wand/
+l:wand-sparkles: Lucide | ISC | https://icon-sets.iconify.design/lucide/wand-sparkles/
+l:flask-conical: Lucide | ISC | https://icon-sets.iconify.design/lucide/flask-conical/
+l:church: Lucide | ISC | https://icon-sets.iconify.design/lucide/church/
+l:cross: Lucide | ISC | https://icon-sets.iconify.design/lucide/cross/
+l:flame: Lucide | ISC | https://icon-sets.iconify.design/lucide/flame/
+l:axe: Lucide | ISC | https://icon-sets.iconify.design/lucide/axe/
+g:bow-arrow: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/bow-arrow/
+l:hammer: Lucide | ISC | https://icon-sets.iconify.design/lucide/hammer/
+l:pickaxe: Lucide | ISC | https://icon-sets.iconify.design/lucide/pickaxe/
+l:tent: Lucide | ISC | https://icon-sets.iconify.design/lucide/tent/
+l:trees: Lucide | ISC | https://icon-sets.iconify.design/lucide/trees/
+l:leaf: Lucide | ISC | https://icon-sets.iconify.design/lucide/leaf/
+l:door-open: Lucide | ISC | https://icon-sets.iconify.design/lucide/door-open/
+l:circle-dashed: Lucide | ISC | https://icon-sets.iconify.design/lucide/circle-dashed/
+l:shield-alert: Lucide | ISC | https://icon-sets.iconify.design/lucide/shield-alert/
+l:trophy: Lucide | ISC | https://icon-sets.iconify.design/lucide/trophy/
+a:dragon: Font Awesome 6 Solid | CC BY 4.0 | https://icon-sets.iconify.design/fa6-solid/dragon/
+g:dragon-head: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/dragon-head/
+l:rose: Lucide | ISC | https://icon-sets.iconify.design/lucide/rose/
+l:flower-2: Lucide | ISC | https://icon-sets.iconify.design/lucide/flower-2/
+g:diamond-ring: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/diamond-ring/
+l:mail: Lucide | ISC | https://icon-sets.iconify.design/lucide/mail/
+l:wine: Lucide | ISC | https://icon-sets.iconify.design/lucide/wine/
+l:music: Lucide | ISC | https://icon-sets.iconify.design/lucide/music/
+l:shirt: Lucide | ISC | https://icon-sets.iconify.design/lucide/shirt/
+l:ribbon: Lucide | ISC | https://icon-sets.iconify.design/lucide/ribbon/
+l:medal: Lucide | ISC | https://icon-sets.iconify.design/lucide/medal/
+l:landmark: Lucide | ISC | https://icon-sets.iconify.design/lucide/landmark/
+l:moon-star: Lucide | ISC | https://icon-sets.iconify.design/lucide/moon-star/
+l:building-2: Lucide | ISC | https://icon-sets.iconify.design/lucide/building-2/
+l:briefcase-business: Lucide | ISC | https://icon-sets.iconify.design/lucide/briefcase-business/
+l:wallet: Lucide | ISC | https://icon-sets.iconify.design/lucide/wallet/
+l:hotel: Lucide | ISC | https://icon-sets.iconify.design/lucide/hotel/
+l:store: Lucide | ISC | https://icon-sets.iconify.design/lucide/store/
+l:shopping-bag: Lucide | ISC | https://icon-sets.iconify.design/lucide/shopping-bag/
+l:school: Lucide | ISC | https://icon-sets.iconify.design/lucide/school/
+l:hospital: Lucide | ISC | https://icon-sets.iconify.design/lucide/hospital/
+l:stethoscope: Lucide | ISC | https://icon-sets.iconify.design/lucide/stethoscope/
+l:car: Lucide | ISC | https://icon-sets.iconify.design/lucide/car/
+l:plane: Lucide | ISC | https://icon-sets.iconify.design/lucide/plane/
+l:train-front: Lucide | ISC | https://icon-sets.iconify.design/lucide/train-front/
+l:smartphone: Lucide | ISC | https://icon-sets.iconify.design/lucide/smartphone/
+l:laptop: Lucide | ISC | https://icon-sets.iconify.design/lucide/laptop/
+l:camera: Lucide | ISC | https://icon-sets.iconify.design/lucide/camera/
+l:film: Lucide | ISC | https://icon-sets.iconify.design/lucide/film/
+l:headphones: Lucide | ISC | https://icon-sets.iconify.design/lucide/headphones/
+l:coffee: Lucide | ISC | https://icon-sets.iconify.design/lucide/coffee/
+l:languages: Lucide | ISC | https://icon-sets.iconify.design/lucide/languages/
+l:palette: Lucide | ISC | https://icon-sets.iconify.design/lucide/palette/
+l:utensils: Lucide | ISC | https://icon-sets.iconify.design/lucide/utensils/
+l:dumbbell: Lucide | ISC | https://icon-sets.iconify.design/lucide/dumbbell/
+l:newspaper: Lucide | ISC | https://icon-sets.iconify.design/lucide/newspaper/
+l:clock: Lucide | ISC | https://icon-sets.iconify.design/lucide/clock/
+f:cherry-blossom: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/cherry-blossom/
+g:lotus-flower: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/lotus-flower/
+g:rose: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/rose/
+f:sunflower: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/sunflower/
+g:dandelion-flower: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/dandelion-flower/
+l:tree-deciduous: Lucide | ISC | https://icon-sets.iconify.design/lucide/tree-deciduous/
+l:sprout: Lucide | ISC | https://icon-sets.iconify.design/lucide/sprout/
+l:clover: Lucide | ISC | https://icon-sets.iconify.design/lucide/clover/
+l:wheat: Lucide | ISC | https://icon-sets.iconify.design/lucide/wheat/
+g:daisy: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/daisy/
+l:grape: Lucide | ISC | https://icon-sets.iconify.design/lucide/grape/
+g:herbs-bundle: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/herbs-bundle/
+l:palmtree: Lucide | ISC | https://icon-sets.iconify.design/lucide/palmtree/
+f:hibiscus: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/hibiscus/
+g:flower-emblem: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/flower-emblem/
+f:blossom: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/blossom/
+g:fox: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/fox/
+g:wolf-head: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/wolf-head/
+f:lion: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/lion/
+f:bear: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/bear/
+f:deer: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/deer/
+f:horse: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/horse/
+l:dog: Lucide | ISC | https://icon-sets.iconify.design/lucide/dog/
+l:cat: Lucide | ISC | https://icon-sets.iconify.design/lucide/cat/
+l:rabbit: Lucide | ISC | https://icon-sets.iconify.design/lucide/rabbit/
+f:snake: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/snake/
+p:eagle: IconPark Outline | Apache 2.0 | https://icon-sets.iconify.design/icon-park-outline/eagle/
+a:crow: Font Awesome 6 Solid | CC BY 4.0 | https://icon-sets.iconify.design/fa6-solid/crow/
+p:swallow: IconPark Outline | Apache 2.0 | https://icon-sets.iconify.design/icon-park-outline/swallow/
+p:butterfly: IconPark Outline | Apache 2.0 | https://icon-sets.iconify.design/icon-park-outline/butterfly/
+f:honeybee: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/honeybee/
+f:spider: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/spider/
+f:whale: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/whale/
+l:fish: Lucide | ISC | https://icon-sets.iconify.design/lucide/fish/
+l:turtle: Lucide | ISC | https://icon-sets.iconify.design/lucide/turtle/
+f:unicorn: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/unicorn/
+g:griffin-symbol: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/griffin-symbol/
+f:owl: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/owl/
+g:swan: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/swan/
+g:eagle-head: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/eagle-head/
+g:crossbow: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/crossbow/
+g:wizard-staff: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/wizard-staff/
+g:whip: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/whip/
+g:plain-dagger: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/plain-dagger/
+g:breastplate: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/breastplate/
+g:helmet: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/helmet/
+l:watch: Lucide | ISC | https://icon-sets.iconify.design/lucide/watch/
+l:flask-round: Lucide | ISC | https://icon-sets.iconify.design/lucide/flask-round/
+l:globe: Lucide | ISC | https://icon-sets.iconify.design/lucide/globe/
+l:waves: Lucide | ISC | https://icon-sets.iconify.design/lucide/waves/
+l:waypoints: Lucide | ISC | https://icon-sets.iconify.design/lucide/waypoints/
+l:anchor: Lucide | ISC | https://icon-sets.iconify.design/lucide/anchor/
+g:cave-entrance: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/cave-entrance/
+l:snowflake: Lucide | ISC | https://icon-sets.iconify.design/lucide/snowflake/
+g:bridge: Game Icons | CC BY 3.0 | https://icon-sets.iconify.design/game-icons/bridge/
+l:warehouse: Lucide | ISC | https://icon-sets.iconify.design/lucide/warehouse/
+l:droplets: Lucide | ISC | https://icon-sets.iconify.design/lucide/droplets/
+l:cloud: Lucide | ISC | https://icon-sets.iconify.design/lucide/cloud/
+l:cloud-rain: Lucide | ISC | https://icon-sets.iconify.design/lucide/cloud-rain/
+l:heart-pulse: Lucide | ISC | https://icon-sets.iconify.design/lucide/heart-pulse/
+l:orbit: Lucide | ISC | https://icon-sets.iconify.design/lucide/orbit/
+l:atom: Lucide | ISC | https://icon-sets.iconify.design/lucide/atom/
+l:circle: Lucide | ISC | https://icon-sets.iconify.design/lucide/circle/
+l:eclipse: Lucide | ISC | https://icon-sets.iconify.design/lucide/eclipse/
+f:comet: Fluent Emoji High Contrast | MIT | https://icon-sets.iconify.design/fluent-emoji-high-contrast/comet/
+l:cloud-sun: Lucide | ISC | https://icon-sets.iconify.design/lucide/cloud-sun/
+l:sunrise: Lucide | ISC | https://icon-sets.iconify.design/lucide/sunrise/
+l:sunset: Lucide | ISC | https://icon-sets.iconify.design/lucide/sunset/
+l:flower: Lucide | ISC | https://icon-sets.iconify.design/lucide/flower/
+l:sun-dim: Lucide | ISC | https://icon-sets.iconify.design/lucide/sun-dim/
+l:hourglass: Lucide | ISC | https://icon-sets.iconify.design/lucide/hourglass/
+l:diamond: Lucide | ISC | https://icon-sets.iconify.design/lucide/diamond/
+l:circle-dot: Lucide | ISC | https://icon-sets.iconify.design/lucide/circle-dot/
+l:triangle: Lucide | ISC | https://icon-sets.iconify.design/lucide/triangle/
+l:square: Lucide | ISC | https://icon-sets.iconify.design/lucide/square/
+l:hexagon: Lucide | ISC | https://icon-sets.iconify.design/lucide/hexagon/

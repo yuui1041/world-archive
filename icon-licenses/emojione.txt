@@ -1,0 +1,7 @@
+Emoji One (Monotone), version 2.2.7, as distributed by Iconify.
+Author: Emoji One
+Upstream archive: https://github.com/EmojiTwo/emojitwo
+Distribution metadata: https://github.com/iconify/icon-sets/blob/master/json/emojione-monotone.json
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The original monochrome SVG shapes are included and the display color is customizable.
