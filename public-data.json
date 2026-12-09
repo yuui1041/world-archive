@@ -2,7 +2,7 @@
   "format": "WORLD_ARCHIVE_PUBLIC",
   "version": 1,
   "creator": "묵경",
-  "publishedAt": "2026-12-09T10:36:01.275Z",
+  "publishedAt": "2026-12-09T10:39:23.846Z",
   "worlds": [
     {
       "id": "honok",
@@ -151,17 +151,6 @@
               "type": "textarea",
               "displayStyle": "default",
               "options": []
-            },
-            {
-              "id": "abff2823-1ed6-450f-bf49-1d5820a05f1f",
-              "name": "무기 상세 설정",
-              "section": "무기",
-              "type": "repeat",
-              "displayStyle": "default",
-              "options": [
-                "항목",
-                "상세 내용"
-              ]
             }
           ]
         },
